@@ -18,7 +18,7 @@ The intriguing thing about Kovalam beach is that it is made of two main coves - 
 
 Mainly known for its chilling and leisure vibes, Varkala Beach is way more romantic in terms of ambiance and facilities. Not only Indians, but international tourists too also flock at the Varkala Beach every year to swim, surf, snorkel, and relax. This beach is also less crowded compared to the Kovalam Beach and spellbinds couples with its striking setting. 
 
-Varkala Beach sits on a cliff overlooking the ocean, that’s why couples want to witness the mesmerizing sunset from this beach on Kerala honeymoon trip. Many beach shacks and shops are boarding the Varkala Beach, and the golden sands, and calm, rippling waters of Varkala will surely win your soulmate’s heart if you would pay a visit to Varkala beach. 
+Varkala Beach sits on a cliff overlooking the ocean, that’s why couples want to witness the mesmerizing sunset from this beach on [Kerala honeymoon trip](https://tobefrankmagazine.com/one-trip-is-not-enough-to-explore-the-gods-own-country-kerala). Many beach shacks and shops are boarding the Varkala Beach, and the golden sands, and calm, rippling waters of Varkala will surely win your soulmate’s heart if you would pay a visit to Varkala beach. 
 
 **3. Marari Beach**
 
